@@ -15,8 +15,15 @@
 
 * {
   font-family: "Open Sans", sans-serif;
+  background-color: var(--bc-default);
 }
 
+#page {
+  width: 1200px;
+  box-sizing: border-box;
+  padding: 80px;
+  margin: auto;
+}
 
 h1 {
   font-size: 36px;
@@ -31,4 +38,60 @@ h2 {
 h3 {
   font-size: 28px;
   font-weight: bold;
+}
+
+.headline {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--text-headline);
+  text-transform: uppercase;
+}
+
+img {
+  width: 100%;
+  border-radius: 28px;
+}
+
+.description {
+  text-align: center;
+}
+
+img + .description {
+  font-style: italic;
+}
+
+.divisor {
+  display: block;
+  border-bottom: solid 1px var(--border-color);
+}
+
+.card-travel img {
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.negrito {
+  font-weight: bold;
+}
+
+.azul {
+  color: var(--accent-blue)
+}
+
+.laranja {
+  color: var(--accent-orange)
+}
+
+.rosa {
+  color: var(--accent-pink)
+}
+
+.roxo {
+  color: var(--accent-purple)
+}
+
+
+footer {
+  text-align: center;
 }
